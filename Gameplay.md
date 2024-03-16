@@ -22,7 +22,7 @@ Another time indicates how long until the match ends.
 
 ![Game Menu](https://github.com/CS-130-Winter-2024/balhalla/assets/93559391/52f51bfb-3c60-4698-96f3-8a22d98284b0)
 
-You will be greeted by the game menu upon entering the game
+You will be greeted by the game menu upon entering the game. This also displays your profile stats.
 
 ![Profile Picture](https://github.com/CS-130-Winter-2024/balhalla/assets/93559391/21795240-0986-40cb-a7bc-17b4e344793d)
 
