@@ -1,1 +1,3 @@
-How to make changes to Balhalla
+Developers can make changes to Balhalla through the following methods:
+  * [Replit (Preferred)](https://github.com/CS-130-Winter-2024/balhalla/wiki/Replit-(Preferred))
+  * [Local Development](https://github.com/CS-130-Winter-2024/balhalla/wiki/Local-Development)
