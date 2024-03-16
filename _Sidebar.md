@@ -7,4 +7,4 @@
   * [Shop](https://github.com/CS-130-Winter-2024/balhalla/wiki/Shop)
 * For Developers
   * [Replit (Preferred)](https://github.com/CS-130-Winter-2024/balhalla/wiki/Replit-(Preferred))
-  * Local Development
+  * [Local Development](https://github.com/CS-130-Winter-2024/balhalla/wiki/Local-Development)
