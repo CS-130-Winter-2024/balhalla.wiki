@@ -3,7 +3,7 @@
   * [Register](https://github.com/CS-130-Winter-2024/balhalla/wiki/Account-Registration)
   * [Login](https://github.com/CS-130-Winter-2024/balhalla/wiki/Account-Login)
   * [Gameplay](https://github.com/CS-130-Winter-2024/balhalla/wiki/Gameplay)
-  * Leaderboard
+  * [Leaderboard](https://github.com/CS-130-Winter-2024/balhalla/wiki/Leaderboard)
   * Store
 * For Developers
   * Replit
