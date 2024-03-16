@@ -5,6 +5,6 @@
   * [Gameplay](https://github.com/CS-130-Winter-2024/balhalla/wiki/Gameplay)
   * [Leaderboard](https://github.com/CS-130-Winter-2024/balhalla/wiki/Leaderboard)
   * [Shop](https://github.com/CS-130-Winter-2024/balhalla/wiki/Shop)
-* For Developers
+* [For Developers](https://github.com/CS-130-Winter-2024/balhalla/wiki/For-Developers)
   * [Replit (Preferred)](https://github.com/CS-130-Winter-2024/balhalla/wiki/Replit-(Preferred))
   * [Local Development](https://github.com/CS-130-Winter-2024/balhalla/wiki/Local-Development)
