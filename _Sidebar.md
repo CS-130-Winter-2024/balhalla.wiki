@@ -1,4 +1,4 @@
-* Home
+* [Home](https://github.com/CS-130-Winter-2024/balhalla/wiki)
 * [For Players](https://github.com/CS-130-Winter-2024/balhalla/wiki/For-Players)
   * [Register](https://github.com/CS-130-Winter-2024/balhalla/wiki/Account-Registration)
   * [Login](https://github.com/CS-130-Winter-2024/balhalla/wiki/Account-Login)
