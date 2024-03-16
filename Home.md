@@ -1,1 +1,12 @@
-Welcome to the balhalla wiki!
+# Welcome to the balhalla wiki!
+
+Information for playing our game or developing features can be found below:
+* [For Players](https://github.com/CS-130-Winter-2024/balhalla/wiki/For-Players)
+  * [Register](https://github.com/CS-130-Winter-2024/balhalla/wiki/Account-Registration)
+  * [Login](https://github.com/CS-130-Winter-2024/balhalla/wiki/Account-Login)
+  * [Gameplay](https://github.com/CS-130-Winter-2024/balhalla/wiki/Gameplay)
+  * [Leaderboard](https://github.com/CS-130-Winter-2024/balhalla/wiki/Leaderboard)
+  * [Shop](https://github.com/CS-130-Winter-2024/balhalla/wiki/Shop)
+* [For Developers](https://github.com/CS-130-Winter-2024/balhalla/wiki/For-Developers)
+  * [Replit (Preferred)](https://github.com/CS-130-Winter-2024/balhalla/wiki/Replit-(Preferred))
+  * [Local Development](https://github.com/CS-130-Winter-2024/balhalla/wiki/Local-Development)
