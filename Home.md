@@ -1,5 +1,7 @@
 # Welcome to the Balhalla wiki!
 
+This wiki serve as both a user manual and developer manual.
+
 Information for playing our game or developing features can be found below:
 * [For Players](https://github.com/CS-130-Winter-2024/balhalla/wiki/For-Players)
   * [Register](https://github.com/CS-130-Winter-2024/balhalla/wiki/Account-Registration)
