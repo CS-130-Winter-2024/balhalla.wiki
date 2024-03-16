@@ -6,5 +6,5 @@
   * [Leaderboard](https://github.com/CS-130-Winter-2024/balhalla/wiki/Leaderboard)
   * [Shop](https://github.com/CS-130-Winter-2024/balhalla/wiki/Shop)
 * For Developers
-  * Replit
+  * [Replit](https://github.com/CS-130-Winter-2024/balhalla/wiki/Replit-(Preferred))
   * Local Development
