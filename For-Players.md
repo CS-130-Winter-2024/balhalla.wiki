@@ -1,3 +1,5 @@
+No installation is required.
+
 You can play Balhalla by navigating to [https://balhalla.bigcheung.com/](https://balhalla.bigcheung.com/).
 
 More detailed instructions if you have any difficulty are linked below:
