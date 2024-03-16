@@ -9,4 +9,5 @@
 * Navigate to [http://localhost:8080/](http://localhost:8080/) on your preferred browser to view your changes.
 
 For reference:
+
 ![Local Development](https://github.com/CS-130-Winter-2024/balhalla/assets/93559391/2f2224c7-d338-4d47-974d-ab2975aab665)
